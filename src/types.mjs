@@ -1,0 +1,6 @@
+export const ECommandType = {
+  UNSUPPORTED_MESSAGE_TYPE: "UNSUPPORTED_MESSAGE_TYPE",
+  UNKNOWN: "UNKNOWN",
+  PING: "PING",
+  HELLO: "HELLO",
+};
